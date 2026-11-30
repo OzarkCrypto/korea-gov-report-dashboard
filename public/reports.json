@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T06:27:47.521Z",
+  "lastUpdated": "2026-11-30T07:08:18.138Z",
   "reports": {
     "국회예산정책처": [],
     "한국전력거래소": [
@@ -24,7 +24,23 @@
     "금융감독원": [],
     "통계청 경제활동인구조사": [],
     "통계청 소비자물가": [],
-    "대외경제정책연구원 (KIEP)": [],
+    "대외경제정책연구원 (KIEP)": [
+      {
+        "title": "Severe Weather and Sectoral Prices in the U.S.",
+        "url": "https://www.kiep.go.kr/gallery.es?mid=a10101010000&bid=0001&tag=&b_list=10&act=view&list_no=12704&nPage=1&vlist_no_npage=0&keyField=&keyWord=&orderby=",
+        "date": ""
+      },
+      {
+        "title": "Economic Integration and Consumption Risk Sharing in APEC: An Empirical Assessme..",
+        "url": "https://www.kiep.go.kr/gallery.es?mid=a10101010000&bid=0001&tag=&b_list=10&act=view&list_no=12707&nPage=1&vlist_no_npage=0&keyField=&keyWord=&orderby=",
+        "date": ""
+      },
+      {
+        "title": "인도 그린수소 산업 육성 정책의 주요 내용과 한-인도 협력 확대 방안",
+        "url": "https://www.kiep.go.kr/gallery.es?mid=a10101010000&bid=0001&tag=&b_list=10&act=view&list_no=12632&nPage=1&vlist_no_npage=0&keyField=&keyWord=&orderby=",
+        "date": ""
+      }
+    ],
     "산업연구원 (KIET)": [],
     "한국금융연구원": [
       {
