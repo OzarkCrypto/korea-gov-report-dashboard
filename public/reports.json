@@ -1,21 +1,21 @@
 {
-  "lastUpdated": "2026-12-02T20:52:56.591Z",
+  "lastUpdated": "2026-12-04T00:28:30.375Z",
   "reports": {
     "국회예산정책처": [],
     "한국전력거래소": [
       {
+        "title": "안전보건관리규정 제4차 개정 공포",
+        "url": "https://www.kpx.or.kr/board.es?mid=a10206010000&bid=0033&act=view&list_no=78640&tag=&nPage=1",
+        "date": ""
+      },
+      {
+        "title": "안전사고에 관한 임원 문책규정 제1차 개정 공포",
+        "url": "https://www.kpx.or.kr/board.es?mid=a10206010000&bid=0033&act=view&list_no=78639&tag=&nPage=1",
+        "date": ""
+      },
+      {
         "title": "내부통제 운영 규정 제정 공포",
         "url": "https://www.kpx.or.kr/board.es?mid=a10206010000&bid=0033&act=view&list_no=78588&tag=&nPage=1",
-        "date": ""
-      },
-      {
-        "title": "연구개발관리규정 제23차 개정 전문 공포",
-        "url": "https://www.kpx.or.kr/board.es?mid=a10206010000&bid=0033&act=view&list_no=78532&tag=&nPage=1",
-        "date": ""
-      },
-      {
-        "title": "근무성적평정규정 제21차 개정 전문 공포",
-        "url": "https://www.kpx.or.kr/board.es?mid=a10206010000&bid=0033&act=view&list_no=78327&tag=&nPage=1",
         "date": ""
       }
     ],
@@ -24,23 +24,7 @@
     "금융감독원": [],
     "통계청 경제활동인구조사": [],
     "통계청 소비자물가": [],
-    "대외경제정책연구원 (KIEP)": [
-      {
-        "title": "Climate Change and Industrial Resilience in APEC: The Roles of Trade, GVC Partic..",
-        "url": "https://www.kiep.go.kr/gallery.es?mid=a10101010000&bid=0001&tag=&b_list=10&act=view&list_no=12721&nPage=1&vlist_no_npage=0&keyField=&keyWord=&orderby=",
-        "date": ""
-      },
-      {
-        "title": "Severe Weather and Sectoral Prices in the U.S.",
-        "url": "https://www.kiep.go.kr/gallery.es?mid=a10101010000&bid=0001&tag=&b_list=10&act=view&list_no=12704&nPage=1&vlist_no_npage=0&keyField=&keyWord=&orderby=",
-        "date": ""
-      },
-      {
-        "title": "Economic Integration and Consumption Risk Sharing in APEC: An Empirical Assessme..",
-        "url": "https://www.kiep.go.kr/gallery.es?mid=a10101010000&bid=0001&tag=&b_list=10&act=view&list_no=12707&nPage=1&vlist_no_npage=0&keyField=&keyWord=&orderby=",
-        "date": ""
-      }
-    ],
+    "대외경제정책연구원 (KIEP)": [],
     "산업연구원 (KIET)": [],
     "한국금융연구원": [
       {
