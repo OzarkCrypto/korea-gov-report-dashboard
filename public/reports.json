@@ -1,8 +1,24 @@
 {
-  "lastUpdated": "2026-12-10T13:49:13.512Z",
+  "lastUpdated": "2026-12-11T14:19:58.454Z",
   "reports": {
     "국회예산정책처": [],
-    "한국전력거래소": [],
+    "한국전력거래소": [
+      {
+        "title": "안전보건관리규정 제4차 개정 공포",
+        "url": "https://www.kpx.or.kr/board.es?mid=a10206010000&bid=0033&act=view&list_no=78640&tag=&nPage=1",
+        "date": ""
+      },
+      {
+        "title": "안전사고에 관한 임원 문책규정 제1차 개정 공포",
+        "url": "https://www.kpx.or.kr/board.es?mid=a10206010000&bid=0033&act=view&list_no=78639&tag=&nPage=1",
+        "date": ""
+      },
+      {
+        "title": "내부통제 운영 규정 제정 공포",
+        "url": "https://www.kpx.or.kr/board.es?mid=a10206010000&bid=0033&act=view&list_no=78588&tag=&nPage=1",
+        "date": ""
+      }
+    ],
     "한국은행": [],
     "한국개발연구원 (KDI)": [],
     "금융감독원": [],
